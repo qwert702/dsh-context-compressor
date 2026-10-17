@@ -1,7 +1,7 @@
 {
   "name": "dsh-context-compressor",
-  "version": "0.1.0",
-  "description": "Context compression for small-context models on the DeepSeek Harness Web GUI: one click condenses the whole conversation into a few sentences, opens a fresh session in the same workspace, and re-injects the summary as the first message so a small model keeps working with a clean, compact context.",
+  "version": "0.2.0",
+  "description": "Context compression for small-context models on the DeepSeek Harness Web GUI (harness 0.2.0-rc.2): one click condenses the whole conversation into a few sentences, opens a fresh session in the same workspace, and re-injects the summary as the first message so a small model keeps working with a clean, compact context.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -20,9 +20,10 @@
     "client": {
       "platform": "web",
       "inject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-conversation"
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace"
       ]
     }
   },
